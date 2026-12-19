@@ -10,8 +10,8 @@ keeping outputs bounded by a schema and explicit safety limits.
 ## Model identity
 
 - Base model ID: `Qwen/Qwen3.5-4B`
-- Fine-tuned model ID: `[Hugging Face model ID pending]`
-- Base-model license: `[Verify from the base model card; pending]`
+- Fine-tuned model ID: `ridhi31/letter-decoder-adapter`
+- Base-model license: Apache-2.0 (per the Qwen3.5-4B model card)
 - Project code license: MIT (`LICENSE`)
 - Author: Ridhi Jaisingh
 - Date: 2026-12-19
@@ -76,9 +76,9 @@ metrics and sample output here. Do not train on the held-out set.
 
 ## Links
 
-- Hugging Face model: `[URL pending]`
-- Kaggle notebook: `[URL pending]`
-- Adaption platform credit: `[URL pending]`
+- Hugging Face model: https://huggingface.co/ridhi31/letter-decoder-adapter
+- Kaggle notebook: https://www.kaggle.com/code/incendiaryhavocj/letter-decoder-inference
+- Adaption platform interface: https://my-app-id3yy3.adaptionlabs.app
 
 ## Limitations
 

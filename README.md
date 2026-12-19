@@ -18,9 +18,9 @@ or tell a candidate to accept or reject an offer.
 
 ## Links
 
-- Hugging Face model: `[URL pending]`
-- Kaggle notebook: `[URL pending]`
-- Adaption platform credit: `[URL pending]`
+- Hugging Face model: https://huggingface.co/ridhi31/letter-decoder-adapter
+- Kaggle notebook: https://www.kaggle.com/code/incendiaryhavocj/letter-decoder-inference
+- Adaption platform interface: https://my-app-id3yy3.adaptionlabs.app
 
 ## Output contract
 
@@ -77,7 +77,8 @@ model, generate predictions on held-out `data/eval.jsonl`, and run:
 python scripts/evaluate.py --base-jsonl <base-predictions.jsonl> --tuned-jsonl <tuned-predictions.jsonl>
 ```
 
-Final export, notebook, and artifact URLs are **pending**. Never train on
+The published interface is available at the Adaption link above. Final measured
+base-vs-tuned evaluation metrics remain **pending**. Never train on
 `data/eval.jsonl`.
 
 ## Results
